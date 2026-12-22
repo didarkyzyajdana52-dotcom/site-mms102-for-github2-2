@@ -13,4 +13,4 @@ The same table is shown on the website: `about.html#contributions`.
 | Aisha | Audio editing | Six tracks: sound design, voice edit, mixing and mastering | `audio.html`, `assets/audio/` |
 | Aisha | 3D graphics | Prepared models in Blender, hero whale scene and 3D carousel in Three.js | `js/whale-hero.js`, `js/sea-carousel.js`, `assets/models/` |
 | Aisha | JavaScript | Video and audio players, site assistant | `js/video.js`, `js/audio.js`, `js/assistant*.js` |
-| Aisha | Testing | Checked every page on phone, tablet and laptop, keyboard use and reduced motion | all pages |
+| Aisha | Testing.| Checked every page on phone, tablet and laptop, keyboard use and reduced motion | all pages |

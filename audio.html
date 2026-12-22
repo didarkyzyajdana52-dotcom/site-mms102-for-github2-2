@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audio editing · Interactive Blue Whale Sanctuary</title>
+  <meta name="description" content="Six labelled audio works about blue whales with play, pause and seek controls.">
+  <meta name="theme-color" content="#0F766E">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F766E'/%3E%3Cpath d='M5 18c4-6 13-7 19-3l3-3v8l-3-2c-5 4-14 4-19 0z' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-nav">
+    <nav class="wrap" aria-label="Main">
+      <a class="brand-name" href="index.html">Blue Whale Sanctuary</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> Menu
+      </button>
+      <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="image.html">Image editing</a></li>
+          <li><a href="video.html">Video</a></li>
+          <li><a href="audio.html" aria-current="page">Audio</a></li>
+          <li><a href="3d.html">3D graphics</a></li>
+          <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap page-head">
+      <h1 class="display-l">Audio editing</h1>
+      <p>Six tracks, 1:45 to 3:40 each. Press play on any track; the one playing before it stops. Select a title to read how it was made.</p>
+    </div>
+    <div class="wrap">
+      <ol class="tracks reveal" data-tracks aria-label="Tracks"></ol>
+      <section class="work-info track-details" data-track-details aria-live="polite" aria-label="Selected track"></section>
+    </div>
+    <div style="height:72px"></div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="brand-name" href="index.html">Interactive Blue Whale Sanctuary</a>
+        <p class="small">MMS102 final project · <span data-year>2026</span> · Aidana &amp; Aisha</p>
+      </div>
+      <ul aria-label="Footer">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="image.html">Image editing</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a href="audio.html">Audio</a></li>
+        <li><a href="3d.html">3D graphics</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="js/audio-data.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/ai-config.js"></script>
+  <script src="js/assistant-data.js"></script>
+  <script src="js/assistant.js"></script>
+</body>
+</html>

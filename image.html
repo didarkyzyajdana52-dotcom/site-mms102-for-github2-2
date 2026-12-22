@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image editing · Interactive Blue Whale Sanctuary</title>
+  <meta name="description" content="Three edited whale photographs with a Before / After comparison drawn on canvas.">
+  <meta name="theme-color" content="#0F766E">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F766E'/%3E%3Cpath d='M5 18c4-6 13-7 19-3l3-3v8l-3-2c-5 4-14 4-19 0z' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-nav">
+    <nav class="wrap" aria-label="Main">
+      <a class="brand-name" href="index.html">Blue Whale Sanctuary</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> Menu
+      </button>
+      <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="image.html" aria-current="page">Image editing</a></li>
+          <li><a href="video.html">Video</a></li>
+          <li><a href="audio.html">Audio</a></li>
+          <li><a href="3d.html">3D graphics</a></li>
+          <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap page-head">
+      <h1 class="display-l">Image editing</h1>
+      <p>Three edited photographs. Select one to open it full-window and drag the divider to compare the original with the edited version. The third plate is a photo manipulation made from three photographs.</p>
+    </div>
+    <div class="wrap">
+      <div class="gallery">
+        <figure class="plate reveal" data-plate data-title="Into the Blue" data-label="Plate 01 · Colour grading" data-before="assets/images/into-the-blue-before.jpg" data-after="assets/images/into-the-blue-after.jpg" data-note="Cooler white balance, more contrast and saturation, and a soft vignette so the eye goes to the whale. Photo: Niels Raes · iNaturalist · CC BY.">
+          <button type="button" aria-label="Open Into the Blue full-window and compare before and after">
+            <img src="assets/images/into-the-blue-after.jpg" alt="A blue whale's long grey back at the surface of a dark blue sea" width="1024" height="682" >
+            <span class="tag">Before / After</span>
+          </button>
+          <figcaption>
+            <p class="label">Plate 01 · Colour grading</p>
+            <h2 class="display-s">Into the Blue</h2>
+            <p class="small">Lightroom, Photoshop<br>Photo: Niels Raes · iNaturalist · CC BY</p>
+          </figcaption>
+        </figure>
+        <figure class="plate reveal" data-plate data-title="Breath of a Giant" data-label="Plate 02 · Tone and detail" data-before="assets/images/breath-of-a-giant-before.jpg" data-after="assets/images/breath-of-a-giant-after.jpg" data-note="Levels to remove the grey haze, more contrast, light sharpening on the spray. Photo: William Stephens · iNaturalist · CC BY.">
+          <button type="button" aria-label="Open Breath of a Giant full-window and compare before and after">
+            <img src="assets/images/breath-of-a-giant-after.jpg" alt="A tall spray of breath rising above a blue whale's back" width="1600" height="1200" loading="lazy">
+            <span class="tag">Before / After</span>
+          </button>
+          <figcaption>
+            <p class="label">Plate 02 · Tone and detail</p>
+            <h2 class="display-s">Breath of a Giant</h2>
+            <p class="small">Photoshop<br>Photo: William Stephens · iNaturalist · CC BY</p>
+          </figcaption>
+        </figure>
+        <figure class="plate reveal" data-plate data-title="The Last Light" data-label="Plate 03 · Photo manipulation" data-before="assets/images/last-light-before.jpg" data-after="assets/images/last-light-after.jpg" data-note="Composite of three photographs: new sunset sky, sun and glow, light path on the sea, a second whale's breath, colour grade and title. Photos: Melissa McMasters, Justin Diaz, William Stephens · iNaturalist · CC BY.">
+          <button type="button" aria-label="Open The Last Light full-window and compare before and after">
+            <img src="assets/images/last-light-after.jpg" alt="Photo manipulation: a whale's fluke rising from a dark sea in front of a large setting sun, with the title The Last Light" width="1600" height="1066" loading="lazy">
+            <span class="tag tag--accent">Photo manipulation · Before / After</span>
+          </button>
+          <figcaption>
+            <p class="label">Plate 03 · Photo manipulation</p>
+            <h2 class="display-s">The Last Light</h2>
+            <p class="small">Photoshop: masks, blend modes, gradients, type<br>Photos: Melissa McMasters, Justin Diaz, William Stephens · iNaturalist · CC BY</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+    <section class="section" aria-labelledby="notes-h">
+      <div class="wrap">
+        <div class="section-head reveal"><h2 class="display-m" id="notes-h">About each work</h2><p>What we wanted, which tools we used and exactly what was changed.</p></div>
+        <div class="notes-grid">
+        <article class="work-info reveal">
+          <p class="label label--brand">Plate 01</p><h3 class="display-s">Into the Blue</h3>
+          <dl>
+            <dt>Title</dt><dd>Into the Blue</dd>
+            <dt>Concept / purpose</dt><dd>Make a flat, hazy surface photo feel like deep open ocean, so the whale's long back is the first thing you see.</dd>
+            <dt>Tools and techniques</dt><dd><ul class="chips"><li>Lightroom</li><li>Photoshop</li><li>White balance</li><li>Vignette</li></ul></dd>
+            <dt>Work performed</dt><dd>Cooled the white balance (about −400 K), raised contrast about 12 % and saturation about 18 %, pulled the highlights down to keep detail on the wet skin, and added a soft vignette to lead the eye to the whale.</dd>
+            <dt>Author and contributions</dt><dd>Aidana: grading and retouching · Aisha: choice of photo and feedback</dd>
+          </dl>
+        </article>
+        <article class="work-info reveal">
+          <p class="label label--brand">Plate 02</p><h3 class="display-s">Breath of a Giant</h3>
+          <dl>
+            <dt>Title</dt><dd>Breath of a Giant</dd>
+            <dt>Concept / purpose</dt><dd>Show the power of one breath: a spout taller than a house.</dd>
+            <dt>Tools and techniques</dt><dd><ul class="chips"><li>Photoshop</li><li>Levels</li><li>Unsharp mask</li><li>Crop</li></ul></dd>
+            <dt>Work performed</dt><dd>Set Levels from the darkest to the brightest point to remove the grey haze, raised contrast about 10 %, sharpened only the spray with a mask, raised saturation about 10 % and cropped tighter so the spout fills the frame.</dd>
+            <dt>Author and contributions</dt><dd>Aisha: tone and detail · Aidana: crop and final check</dd>
+          </dl>
+        </article>
+        <article class="work-info reveal">
+          <p class="label label--brand">Plate 03</p><h3 class="display-s">The Last Light (photo manipulation)</h3>
+          <dl>
+            <dt>Title</dt><dd>The Last Light (photo manipulation)</dd>
+            <dt>Concept / purpose</dt><dd>A poster-like scene that does not exist in one photo: a whale diving into the sunset, as a calm message that only 5,000–15,000 blue whales remain.</dd>
+            <dt>Tools and techniques</dt><dd><ul class="chips"><li>Photoshop</li><li>Layer masks</li><li>Blend modes (Screen)</li><li>Gradient map</li><li>Type</li></ul></dd>
+            <dt>Work performed</dt><dd>Masked out the grey sky of the fluke photo and painted a new sunset sky; added the sun with a glow; blended the sparkle of a second photo in Screen mode to make a light path on the water; added a distant whale breath from a third photo; darkened and warmed the sea; added a vignette and the title in Fraunces.</dd>
+            <dt>Author and contributions</dt><dd>Aidana: compositing and colour · Aisha: idea, sky and typography</dd>
+          </dl>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+      <div class="viewer-top">
+        <div>
+          <p class="label" style="color:var(--accent)" data-v-label></p>
+          <h2 class="display-s" id="viewer-title" data-v-title></h2>
+        </div>
+        <div class="group">
+          <button class="btn btn-ghost" type="button" data-mode="compare" aria-pressed="true">Compare</button>
+          <button class="btn btn-ghost" type="button" data-mode="before" aria-pressed="false">Before</button>
+          <button class="btn btn-ghost" type="button" data-mode="after" aria-pressed="false">After</button>
+          <button class="btn btn-ghost" type="button" data-v-fs aria-pressed="false" aria-label="Full screen">⛶ <span class="lbl">Full screen</span></button>
+          <button class="btn btn-ghost" type="button" data-v-close aria-label="Close viewer">✕ <span class="lbl">Close</span></button>
+        </div>
+      </div>
+      <div class="viewer-stage"><canvas></canvas></div>
+      <div class="viewer-bottom">
+        <p data-v-note></p>
+        <div class="group" style="display:flex;gap:8px;align-items:center">
+          <button class="btn btn-ghost btn-icon" type="button" data-v-prev aria-label="Previous photo">←</button>
+          <span data-v-count aria-live="polite"></span>
+          <button class="btn btn-ghost btn-icon" type="button" data-v-next aria-label="Next photo">→</button>
+        </div>
+      </div>
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="brand-name" href="index.html">Interactive Blue Whale Sanctuary</a>
+        <p class="small">MMS102 final project · <span data-year>2026</span> · Aidana &amp; Aisha</p>
+      </div>
+      <ul aria-label="Footer">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="image.html">Image editing</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a href="audio.html">Audio</a></li>
+        <li><a href="3d.html">3D graphics</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="js/compare-canvas.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/ai-config.js"></script>
+  <script src="js/assistant-data.js"></script>
+  <script src="js/assistant.js"></script>
+</body>
+</html>

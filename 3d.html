@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3D graphics · Interactive Blue Whale Sanctuary</title>
+  <meta name="description" content="Interactive 3D viewer: a dolphin, a school of fish and a manta ray you can rotate and zoom.">
+  <meta name="theme-color" content="#0F766E">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F766E'/%3E%3Cpath d='M5 18c4-6 13-7 19-3l3-3v8l-3-2c-5 4-14 4-19 0z' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-nav">
+    <nav class="wrap" aria-label="Main">
+      <a class="brand-name" href="index.html">Blue Whale Sanctuary</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> Menu
+      </button>
+      <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="image.html">Image editing</a></li>
+          <li><a href="video.html">Video</a></li>
+          <li><a href="audio.html">Audio</a></li>
+          <li><a href="3d.html" aria-current="page">3D graphics</a></li>
+          <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap page-head">
+      <h1 class="display-l">3D graphics</h1>
+      <p>Three sea animals as live 3D models. Drag the view to rotate, scroll or pinch to zoom. Change the animal with the arrows, the dots, the ← → keys or a swipe on the bar below.</p>
+    </div>
+    <div class="wrap">
+      <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Sea animals in 3D">
+        <div class="stage">
+          <div class="stage-ui">
+            <button type="button" data-zoom-in aria-label="Zoom in">+</button>
+            <button type="button" data-zoom-out aria-label="Zoom out">−</button>
+            <button type="button" data-reset aria-label="Reset view">⟲</button>
+            <button type="button" data-pause aria-label="Pause animation">❚❚</button>
+          </div>
+          <span class="loader" role="status">Loading model…</span>
+          <p class="stage-hint">Drag to rotate · scroll / pinch to zoom</p>
+          <div class="stage-fallback"><div><img src="assets/images/card-3d.jpg" alt="Dolphin, fish and manta ray rendered in 3D" width="960" height="720" style="border-radius:8px;max-height:260px;width:auto;margin:0 auto 12px"><p>3D needs WebGL, which is not available in this browser.</p></div></div>
+        </div>
+        <div class="slide-info" aria-live="polite"></div>
+        <div class="carousel-nav">
+          <button class="btn btn-ghost btn-icon" type="button" data-prev aria-label="Previous animal">‹</button>
+          <div class="dots" role="group" aria-label="Choose animal"></div>
+          <span class="carousel-count"></span>
+          <button class="btn btn-ghost btn-icon" type="button" data-next aria-label="Next animal">›</button>
+        </div>
+      </div>
+      <p class="small" style="margin-top:16px">Models: “Animated Fish Pack” by Quaternius, CC0 (public domain), converted to .glb and recoloured in Blender. The whale on the <a href="index.html">home page</a> is also a live 3D model.</p>
+    </div>
+    <div style="height:72px"></div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="brand-name" href="index.html">Interactive Blue Whale Sanctuary</a>
+        <p class="small">MMS102 final project · <span data-year>2026</span> · Aidana &amp; Aisha</p>
+      </div>
+      <ul aria-label="Footer">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="image.html">Image editing</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a href="audio.html">Audio</a></li>
+        <li><a href="3d.html">3D graphics</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="js/vendor/three.min.js"></script>
+  <script src="js/vendor/GLTFLoader.js"></script>
+  <script src="js/vendor/SkeletonUtils.js"></script>
+  <script src="js/models/models-embedded.js"></script>
+  <script src="js/sea3d.js"></script>
+  <script src="js/vendor/OrbitControls.js"></script>
+  <script src="js/sea-carousel.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/ai-config.js"></script>
+  <script src="js/assistant-data.js"></script>
+  <script src="js/assistant.js"></script>
+</body>
+</html>

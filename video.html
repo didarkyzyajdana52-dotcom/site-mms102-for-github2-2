@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Video editing · Interactive Blue Whale Sanctuary</title>
+  <meta name="description" content="Songs of the Deep: a 1:45 blue whale showreel with full controls and full-screen mode.">
+  <meta name="theme-color" content="#0F766E">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F766E'/%3E%3Cpath d='M5 18c4-6 13-7 19-3l3-3v8l-3-2c-5 4-14 4-19 0z' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-nav">
+    <nav class="wrap" aria-label="Main">
+      <a class="brand-name" href="index.html">Blue Whale Sanctuary</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> Menu
+      </button>
+      <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="image.html">Image editing</a></li>
+          <li><a href="video.html" aria-current="page">Video</a></li>
+          <li><a href="audio.html">Audio</a></li>
+          <li><a href="3d.html">3D graphics</a></li>
+          <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap page-head">
+      <h1 class="display-l">Video editing</h1>
+      <p>1 film · 1:45 · 8 shots · Premiere Pro, DaVinci Resolve. Press play when you are ready: nothing starts by itself.</p>
+    </div>
+    <div class="wrap video-layout">
+      <aside aria-label="Shot list">
+        <p class="label" style="margin-bottom:8px">Shots · click to jump</p>
+        <ol class="shot-list">
+          <li><button type="button" data-shot="0"><span class="n">01</span><span class="t">Title: Songs of the Deep</span><span class="tc"></span></button></li>
+          <li><button type="button" data-shot="13"><span class="n">02</span><span class="t">The largest animal</span><span class="tc"></span></button></li>
+          <li><button type="button" data-shot="26"><span class="n">03</span><span class="t">One breath</span><span class="tc"></span></button></li>
+          <li><button type="button" data-shot="39"><span class="n">04</span><span class="t">Up to 30 metres</span><span class="tc"></span></button></li>
+          <li><button type="button" data-shot="52"><span class="n">05</span><span class="t">The dive</span><span class="tc"></span></button></li>
+          <li><button type="button" data-shot="65"><span class="n">06</span><span class="t">Calls below our hearing</span><span class="tc"></span></button></li>
+          <li><button type="button" data-shot="78"><span class="n">07</span><span class="t">How many remain</span><span class="tc"></span></button></li>
+          <li><button type="button" data-shot="91"><span class="n">08</span><span class="t">Protected since 1966</span><span class="tc"></span></button></li>
+        </ol>
+      </aside>
+      <div>
+        <div class="player reveal">
+          <video data-film controls playsinline preload="metadata" poster="assets/images/video-poster.jpg" aria-label="Showreel: Songs of the Deep">
+            <source src="assets/video/songs-of-the-deep.mp4" type="video/mp4">
+            Your browser cannot play this video. <a href="assets/video/songs-of-the-deep.mp4">Download the MP4</a>.
+          </video>
+        </div>
+        <div class="player-bar">
+          <button class="btn btn-primary" type="button" data-film-play aria-pressed="false">▶ <span class="lbl">Play film</span></button>
+          <span class="small">Poster photo: Justin Diaz · iNaturalist · CC BY</span>
+          <button class="btn btn-ghost" type="button" data-film-fs>⛶ Full screen</button>
+        </div>
+        <div class="film-card">
+        <article class="work-info reveal">
+          <p class="label label--brand">Film 01 · 1:45</p><h3 class="display-s">Songs of the Deep</h3>
+          <dl>
+            <dt>Title</dt><dd>Songs of the Deep</dd>
+            <dt>Concept / purpose</dt><dd>A calm 1:45 showreel that introduces the blue whale in eight shots: its size, its breath, its voice and how few remain. It is the trailer for the whole site.</dd>
+            <dt>Tools and techniques</dt><dd><ul class="chips"><li>Cuts</li><li>Cross-dissolves</li><li>Ken Burns moves</li><li>Titles</li><li>Colour grading</li><li>Sound sync</li></ul></dd>
+            <dt>Work performed</dt><dd>Selected 8 photographs and gave each a slow 14-second zoom in or out, joined them with 1-second cross-dissolves, graded every shot to one teal look (contrast +8 %, cooler shadows, vignette), wrote and animated the lower-third titles with fade-ins, cut the shots to the 105-second score so changes land on the music, and faded sound and picture in and out. Exported H.264, 1280×720, 8 MB.</dd>
+            <dt>Author and contributions</dt><dd>Aisha: edit, timing and export · Aidana: titles and colour grade</dd>
+          </dl>
+        </article>
+        </div>
+      </div>
+    </div>
+    <div style="height:72px"></div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="brand-name" href="index.html">Interactive Blue Whale Sanctuary</a>
+        <p class="small">MMS102 final project · <span data-year>2026</span> · Aidana &amp; Aisha</p>
+      </div>
+      <ul aria-label="Footer">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="image.html">Image editing</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a href="audio.html">Audio</a></li>
+        <li><a href="3d.html">3D graphics</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="js/video.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/ai-config.js"></script>
+  <script src="js/assistant-data.js"></script>
+  <script src="js/assistant.js"></script>
+</body>
+</html>

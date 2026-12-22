@@ -1,0 +1,4 @@
+# Groq key and other local secrets: never upload
+.env
+.DS_Store
+_to_delete/

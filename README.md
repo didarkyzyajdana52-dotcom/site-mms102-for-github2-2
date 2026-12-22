@@ -7,8 +7,8 @@ Static site: HTML, CSS and JavaScript only, no framework, no build step, no serv
 
 | Full name | GitHub |
 |---|---|
-| Aidana *(surname)* | `@github-username` |
-| Aisha *(surname)* | `@github-username` |
+| Aidana *(Didarkyzy)*| `@github-username` |
+| Aisha *(Myrzakhaly)* | `@github-username` |
 
 > Fill in full names and GitHub usernames before submission.
 
